@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Конвертер температур</string>
+    <string name="title_main">Конвертер температур</string>
+    <string name="hint_c_to_f">Введите температуру в °C</string>
+    <string name="hint_f_to_c">Введите температуру в °F</string>
+    <string name="cb_c_to_f">Из °C в °F (снято — из °F в °C)</string>
+    <string name="btn_calculate">Рассчитать</string>
+    <string name="btn_next">Далее</string>
+    <string name="result_placeholder">Результат появится здесь</string>
+    <string name="result_format_c_to_f">%.2f °C = %.2f °F</string>
+    <string name="result_format_f_to_c">%.2f °F = %.2f °C</string>
+
+    <string name="error_empty">Введите значение температуры</string>
+    <string name="error_invalid">Введите корректное число</string>
+    <string name="error_calculate_first">Сначала выполните расчёт</string>
+
+    <string name="title_second">Подробности перевода</string>
+    <string name="second_direction_c_to_f">Направление: из Цельсия (°C) в Фаренгейт (°F)</string>
+    <string name="second_direction_f_to_c">Направление: из Фаренгейта (°F) в Цельсий (°C)</string>
+    <string name="second_source_c">Исходное значение: %.2f °C</string>
+    <string name="second_source_f">Исходное значение: %.2f °F</string>
+    <string name="second_result_c">Результат: %.2f °C</string>
+    <string name="second_result_f">Результат: %.2f °F</string>
+    <string name="btn_share">Поделиться результатом</string>
+    <string name="btn_back">Назад</string>
+    <string name="share_chooser_title">Поделиться через</string>
+    <string name="share_text_c_to_f">Конвертер температур: %.2f °C = %.2f °F</string>
+    <string name="share_text_f_to_c">Конвертер температур: %.2f °F = %.2f °C</string>
+
+    <string name="desc_img_main">Иллюстрация термометра</string>
+    <string name="desc_img_second">Значок успешного расчёта</string>
+</resources>

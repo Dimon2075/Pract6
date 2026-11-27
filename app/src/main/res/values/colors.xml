@@ -1,0 +1,7 @@
+<resources>
+    <color name="screen_bg">#F5F7FA</color>
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#44474E</color>
+    <color name="accent_color">#0061A4</color>
+    <color name="btn_text">#FFFFFF</color>
+</resources>

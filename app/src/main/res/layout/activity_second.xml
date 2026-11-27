@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="@dimen/padding_screen">
+
+        <TextView
+            android:id="@+id/tvTitleSecond"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_large"
+            android:gravity="center"
+            android:text="@string/title_second"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/ivSecond"
+            android:layout_width="@dimen/image_second_size"
+            android:layout_height="@dimen/image_second_size"
+            android:layout_marginBottom="@dimen/margin_large"
+            android:contentDescription="@string/desc_img_second"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_check_circle" />
+
+        <TextView
+            android:id="@+id/tvDirectionInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_standard"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_body" />
+
+        <TextView
+            android:id="@+id/tvSourceValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_standard"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_body" />
+
+        <TextView
+            android:id="@+id/tvConvertedValue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_large"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_result"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnShare"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_standard"
+            android:backgroundTint="@color/accent_color"
+            android:onClick="onShareClick"
+            android:text="@string/btn_share"
+            android:textColor="@color/btn_text"
+            android:textSize="@dimen/text_body" />
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/accent_color"
+            android:onClick="onBackClick"
+            android:text="@string/btn_back"
+            android:textColor="@color/btn_text"
+            android:textSize="@dimen/text_body" />
+
+    </LinearLayout>
+</ScrollView>

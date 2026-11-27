@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screen_bg"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/padding_screen">
+
+        <TextView
+            android:id="@+id/tvTitleMain"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_standard"
+            android:gravity="center"
+            android:text="@string/title_main"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold" />
+
+        <ImageView
+            android:id="@+id/ivMain"
+            android:layout_width="381dp"
+            android:layout_height="152dp"
+            android:layout_marginBottom="@dimen/margin_large"
+            android:contentDescription="@string/desc_img_main"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_thermostat" />
+
+        <EditText
+            android:id="@+id/etDegrees"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_standard"
+            android:hint="@string/hint_c_to_f"
+            android:inputType="numberDecimal|numberSigned"
+            android:textColor="@color/text_primary"
+            android:textColorHint="@color/text_secondary"
+            android:textSize="@dimen/text_body" />
+
+        <CheckBox
+            android:id="@+id/cbDirection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_large"
+            android:checked="true"
+            android:text="@string/cb_c_to_f"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_body" />
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/margin_standard"
+            android:backgroundTint="@color/accent_color"
+            android:onClick="onCalculateClick"
+            android:text="@string/btn_calculate"
+            android:textColor="@color/btn_text"
+            android:textSize="@dimen/text_body" />
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_standard"
+            android:layout_marginBottom="@dimen/margin_large"
+            android:gravity="center"
+            android:text="@string/result_placeholder"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_result"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/accent_color"
+            android:onClick="onNextClick"
+            android:text="@string/btn_next"
+            android:textColor="@color/btn_text"
+            android:textSize="@dimen/text_body" />
+
+    </LinearLayout>
+</ScrollView>
